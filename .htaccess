@@ -1,0 +1,13 @@
+# Redirect root to login page
+DirectoryIndex login.php
+
+# Prevent direct access to sensitive files
+<Files "auth.php">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files "config/*.php">
+    Order allow,deny
+    Deny from all
+</Files> 
